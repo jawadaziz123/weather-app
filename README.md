@@ -2,10 +2,11 @@
 
 A modern and responsive weather application built with **React.js**, **Tailwind CSS**, and the **OpenWeather API**. Search for cities, explore current weather conditions, check hourly and weekly forecasts, and customize weather units through a clean and intuitive interface.
 
+Website Link: https://temporaweatherapp.vercel.app/
 
 ## 📸 Screenshots
-<img width="1886" height="877" alt="image" src="https://github.com/user-attachments/assets/e0b48c7e-f0a5-4f99-94d1-b22a099a9215" />
 
+<img width="1886" height="877" alt="image" src="https://github.com/user-attachments/assets/e0b48c7e-f0a5-4f99-94d1-b22a099a9215" />
 
 ## ✨ Features
 
@@ -135,9 +136,7 @@ Software Engineering Student | Aspiring Software Developer
 
 - GitHub: [@jawadaziz123](https://github.com/jawadaziz123)
 
-- LinkedIn: [Jawad Aziz](https://www.linkedin.com/in/jawad-aziz-81ab38364 )
-
-
+- LinkedIn: [Jawad Aziz](https://www.linkedin.com/in/jawad-aziz-81ab38364)
 
 This project is currently available for educational and portfolio purposes.
 
